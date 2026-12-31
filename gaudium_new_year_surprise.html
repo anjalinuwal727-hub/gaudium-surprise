@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A little surprise for you ✨</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 16px;color:#fff;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 110%,#263b70 0%,#101b3b 48%,#070d20 100%);overflow-x:hidden}
+.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.75;box-shadow:0 0 9px #fff;animation:twinkle 2.5s infinite alternate}
+@keyframes twinkle{to{opacity:.18;transform:scale(.55)}}
+.moon{position:fixed;top:8%;right:12%;width:72px;height:72px;border-radius:50%;background:#fff4c7;box-shadow:0 0 30px 9px #f7e6a755}
+.moon:after{content:"";position:absolute;top:-8px;left:23px;width:68px;height:68px;border-radius:50%;background:#101b3b}
+.wrap{position:relative;width:min(100%,650px);text-align:center}
+h1{font-size:clamp(2rem,7vw,3.3rem);font-weight:normal;margin:0 0 12px;text-shadow:0 0 18px #b9caff}
+.sub{color:#d6defb;font-family:Arial,sans-serif;letter-spacing:.08em;margin-bottom:28px}
+button{border:1px solid #d9dfff;background:#ffffff16;color:white;border-radius:30px;padding:15px 24px;font-size:1rem;letter-spacing:.04em;cursor:pointer;box-shadow:0 0 22px #b4c8ff33}
+button:hover{background:#ffffff29}
+.letter{display:none;text-align:left;margin:28px auto 0;padding:25px 24px;border:1px solid #ffffff42;border-radius:18px;background:#0c1630dd;box-shadow:0 15px 50px #0006;line-height:1.75;font-size:1.04rem}
+.letter.show{display:block;animation:appear .8s ease}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.letter h2{text-align:center;color:#fff0bd;font-weight:normal}
+.sign{text-align:right;color:#ffe6ed;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="sky" id="sky"></div><div class="moon"></div>
+<main class="wrap">
+<h1>A little surprise for you ✨</h1>
+<div class="sub">A tiny moment made just for you</div>
+<button onclick="document.getElementById('letter').classList.add('show');this.style.display='none'">OPEN YOUR LITTLE SURPRISE 💌</button>
+<article class="letter" id="letter">
+<h2>Happy New Year 2027! 🎆</h2>
+<p>Hey Gaudium,</p>
+<p>Thank you for being my constant. ❤️</p>
+<p>Tum mere liye sirf ek friend nhi ho, tum hamesha mere best friend banke rahe ho. Shayad tumhe khud bhi andaza nhi hoga ki tum mere liye kitne special ho.</p>
+<p><strong>Tumhari jagah meri life mein koi nhi le sakta.</strong> Aur agar kabhi tum woh jagah chhodkar chale bhi jao, toh woh hamesha khaali hi rahegi. Kyunki kuch log replace nhi hote, aur tum unhi mein se ho.</p>
+<p>Kabhi-kabhi lagta h ki me tumhare liye utni achhi friend nhi ban paayi jitne achhe tum mere liye rahe ho. But honestly, tum mere liye bohot matter karte ho.</p>
+<p>Jab bhi mujhe tumhari zaroorat padi, tum hamesha mere liye available rahe. Na din dekha, na raat. Bas jab bhi mujhe tumhari need thi, tumne time nikala aur meri baat suni.</p>
+<p>Tumhari ek baat jo mujhe sabse zyada achhi lagti h, woh h tumhara nature. Tum un pure souls mein se ho jo khud se pehle dusron ke baare mein sochte hain. Bas meri yahi wish h ki tumhari life mein humesha khushiyan rahein aur tumhe bhi utna hi pyaar aur care mile jitna tum dusron ko dete ho.</p>
+<p><strong>For this New Year, I have only one wish for you:</strong></p>
+<p>May life always be kind to you.</p>
+<p>I hope 2027 brings you beautiful memories, endless reasons to smile and everything your heart silently wishes for.</p>
+<p>Aur please, dusron ka khayal rakhte-rakhte apna khayal rakhna mat bhoolna. Tumhari happiness bhi utni hi important h.</p>
+<p><strong>Thank you for being YOU. Thank you for being my person, my constant support and my best friend Under the same sky, wishing you a thousand beautiful things.</strong></p>
+<p>Shayad me ye sab roz nhi kehti, but I'm genuinely grateful ki tum meri life mein ho.</p>
+<p style="text-align:center"><strong>You are irreplaceable, Gaudium. ❤️</strong></p>
+<p class="sign">Your secret well-wisher ❤️</p>
+</article>
+</main>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.25+Math.random()*.7;sky.appendChild(s)}
+</script>
+</body>
+</html>
